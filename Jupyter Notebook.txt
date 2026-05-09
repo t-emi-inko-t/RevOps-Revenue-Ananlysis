@@ -1,0 +1,20 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\Mr. Sage> python -c "import pandas; import matplotlib; import seaborn; import numpy; print('All packages imported successfully!')"
+All packages imported successfully!
+PS C:\Users\Mr. Sage> jupyter notebook
+
+PS C:\Users\Mr. Sage> cd ~/Desktop
+PS C:\Users\Mr. Sage\Desktop> ```bash
+
+PS C:\Users\Mr. Sage\Desktop> mkdir revops-pipeline-analysis
+
+PS C:\Users\Mr. Sage\Desktop> cd revops-pipeline-analysis
+PS C:\Users\Mr. Sage\Desktop\revops-pipeline-analysis> mkdir data
+
+PS C:\Users\Mr. Sage\Desktop\revops-pipeline-analysis> ls
+
+PS C:\Users\Mr. Sage\Desktop\revops-pipeline-analysis> jupyter notebook
